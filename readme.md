@@ -4,7 +4,6 @@
 ![Test](https://github.com/Eyevinn/encore-exporter/workflows/Go/badge.svg)
 [![Coverage Status](https://coveralls.io/repos/github/Eyevinn/encore-exporter/badge.svg?branch=master)](https://coveralls.io/github/Eyevinn/encore-exporter?branch=master)
 [![GoDoc](https://godoc.org/github.com/Eyevinn/encore-exporter?status.svg)](http://godoc.org/github.com/Eyevinn/encore-exporter)
-[![Go Report Card](https://goreportcard.com/badge/github.com/Eyevinn/encore-exporter)](https://goreportcard.com/report/github.com/Eyevinn/encore-exporter)
 [![license](https://img.shields.io/github/license/Eyevinn/encore-exporter.svg)](https://github.com/Eyevinn/encore-exporter/blob/master/LICENSE)
 <!-- Add a description of the project here -->
 
